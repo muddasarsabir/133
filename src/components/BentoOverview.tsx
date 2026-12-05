@@ -241,17 +241,17 @@ export function BentoOverview({ onNavigate }: BentoOverviewProps) {
 
               {/* Right Identity Column */}
               <div className="sm:col-span-6 flex flex-col justify-center space-y-2.5">
-                <p className="text-xs font-semibold tracking-wide text-[#2563EB] dark:text-[#60A5FA]">
+                <p className="font-mono-tabular text-[11px] font-medium uppercase tracking-[0.14em] text-[#2563EB] dark:text-[#60A5FA]">
                   {PROFILE.role}
                 </p>
-                <h1 className="font-display text-2xl font-bold leading-[1.08] tracking-tight text-zinc-950 dark:text-white sm:text-[1.75rem] text-balance">
+                <h1 className="font-hero text-[1.75rem] font-semibold leading-[1.08] tracking-[-0.015em] text-zinc-950 dark:text-white sm:text-[1.95rem] text-balance">
                   {PROFILE.fullName}
                 </h1>
-                <p className="text-xs sm:text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+                <p className="font-hero-body text-xs sm:text-[13.5px] font-light leading-relaxed text-zinc-600 dark:text-zinc-400">
                   Building end-to-end machine learning pipelines, vision &amp; LLM systems, and resilient web software.
                 </p>
                 <div className="pt-1 flex items-center justify-between gap-2">
-                  <span className="text-[11px] font-medium text-zinc-500 dark:text-zinc-400">
+                  <span className="font-mono-tabular text-[11px] font-medium tracking-wide text-zinc-500 dark:text-zinc-400">
                     Sahiwal · CUI Alumni
                   </span>
                   <motion.button
@@ -671,18 +671,32 @@ export function BentoOverview({ onNavigate }: BentoOverviewProps) {
               </span>
             </motion.div>
 
-            <motion.div
-              whileHover={{ y: -2 }}
-              transition={{ duration: 0.15 }}
-              className="flex flex-col items-center justify-center rounded-xl border border-zinc-200/60 dark:border-white/[0.05] bg-zinc-50/80 dark:bg-white/[0.03] px-3 py-3 text-center transition-colors hover:border-zinc-300 dark:hover:border-white/15"
+            <motion.a
+              href="https://www.youtube.com/@muddasarsabir"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Muhammad Muddasar Sabir YouTube channel (@muddasarsabir)"
+              whileHover={{ y: -2, scale: 1.02 }}
+              whileTap={{ scale: 0.97 }}
+              transition={{ duration: 0.16, ease: EASE_OUT_EXPO }}
+              className="group/yt relative flex min-h-[84px] items-center justify-center overflow-hidden rounded-xl border border-red-400/40 bg-gradient-to-br from-[#FF1E1E] via-[#E10000] to-[#990000] shadow-[inset_0_1px_1px_rgba(255,255,255,0.35),0_10px_26px_-8px_rgba(255,0,0,0.55)] transition-all duration-200 hover:border-red-300/70 hover:shadow-[inset_0_1px_1px_rgba(255,255,255,0.45),0_16px_34px_-6px_rgba(255,0,0,0.72)] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-500"
             >
-              <span className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-zinc-950 dark:text-white">
-                CUI
-              </span>
-              <span className="mt-1 text-[11px] font-medium tracking-wider text-zinc-500 dark:text-zinc-400">
-                SAHIWAL ALUMNI
-              </span>
-            </motion.div>
+              {/* Subtle studio top-left highlight */}
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_28%_22%,rgba(255,255,255,0.28),transparent_62%)]"
+              />
+              {/* Hover specular sweep */}
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/25 to-transparent transition-transform duration-700 group-hover/yt:translate-x-full"
+              />
+              {/* Centered White YouTube Play Triangle */}
+              <Play
+                aria-hidden="true"
+                className="relative z-10 h-9 w-9 fill-white text-white ml-1 drop-shadow-[0_4px_12px_rgba(0,0,0,0.35)] transition-transform duration-200 group-hover/yt:scale-115"
+              />
+            </motion.a>
 
             <motion.div
               whileHover={{ y: -2 }}

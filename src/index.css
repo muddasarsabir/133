@@ -3,6 +3,8 @@
 
 @theme {
   --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-hero: "Playfair Display", Georgia, serif;
+  --font-hero-body: "Outfit", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 }
@@ -22,6 +24,14 @@
 
   h1, h2, h3, h4, .font-display {
     font-family: var(--font-display);
+  }
+
+  .font-hero {
+    font-family: var(--font-hero);
+  }
+
+  .font-hero-body {
+    font-family: var(--font-hero-body);
   }
 
   .font-mono-tabular {

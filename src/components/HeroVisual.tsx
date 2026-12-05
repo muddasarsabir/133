@@ -58,9 +58,6 @@ export function HeroVisual() {
         <span className="text-xs font-semibold tracking-wide text-zinc-600 dark:text-zinc-400 whitespace-nowrap">
           ML Systems Architecture
         </span>
-        <span className="font-mono-tabular text-xs text-zinc-500 dark:text-zinc-400 whitespace-nowrap">
-          CUI Sahiwal
-        </span>
       </div>
 
       {/* Bespoke geometric neural & pipeline SVG illustration */}
